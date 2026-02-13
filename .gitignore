@@ -1,6 +1,26 @@
-node_modules
+# dependencies
+node_modules/
+
+# environment variables (VERY IMPORTANT)
 .env
-dist
-build
-uploads
-coverage
+server/.env
+client/.env
+
+# build output
+dist/
+build/
+
+# uploads (local temp files)
+server/uploads/
+
+# logs
+npm-debug.log*
+yarn-debug.log*
+yarn-error.log*
+
+# OS
+.DS_Store
+Thumbs.db
+
+# vite
+client/node_modules/.vite
